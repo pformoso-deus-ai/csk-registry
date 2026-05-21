@@ -1,0 +1,52 @@
+# Canonical schema for a skill listing. Copy this file to
+# `skills/<your-name>.toml` and fill in the fields below.
+#
+# Every required field is checked by CI. Optional fields can be omitted.
+
+
+# === Identification ============================================
+
+# REQUIRED. The install name. Kebab-case lowercase, [a-z0-9-], 2-40 chars.
+# Must match the filename: skills/<name>.toml.
+name = "example"
+
+# OPTIONAL. A free-form pretty name shown in UIs. Defaults to name.
+# display_name = "Example"
+
+# REQUIRED. One-line description, ≤140 characters. Shown in `csk search`.
+description = "A short, accurate sentence about what this skill does."
+
+
+# === Source ===================================================
+
+# REQUIRED. The public git URL to clone the skill from.
+source = "https://github.com/your-org/your-skill.git"
+
+# OPTIONAL. Subdirectory inside the repo where SKILL.md lives.
+# Required if the SKILL.md is NOT at the repo root.
+# subdir = "packages/your-skill"
+
+# OPTIONAL. Branch, tag, or commit the registry recommends. Defaults to "main".
+# csk respects user overrides via --ref.
+# default_ref = "main"
+
+
+# === Metadata =================================================
+
+# REQUIRED. SPDX license identifier (e.g. "MIT", "Apache-2.0", "BSD-3-Clause").
+license = "MIT"
+
+# OPTIONAL. Project homepage, docs, or marketing page.
+# homepage = "https://example.com/your-skill"
+
+# REQUIRED. GitHub handle of the maintainer (the submitter, by default).
+maintainer = "your-github-handle"
+
+
+# === Discovery ================================================
+
+# REQUIRED. One or more categories from categories.toml.
+categories = ["workflow"]
+
+# OPTIONAL. Free-form tags for search.
+# tags = ["productivity", "review"]

@@ -1,0 +1,13 @@
+name        = "handoff"
+description = "Compress a Claude Code session into a handoff document for clean resumption."
+
+source      = "https://github.com/pformoso-deus-ai/handoff-claude-skill.git"
+subdir      = "handoff"
+default_ref = "main"
+
+license     = "MIT"
+homepage    = "https://github.com/pformoso-deus-ai/handoff-claude-skill"
+maintainer  = "pformoso-deus-ai"
+
+categories  = ["workflow", "context-management"]
+tags        = ["handoff", "session", "compression", "resume", "claude-code"]

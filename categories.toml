@@ -1,0 +1,16 @@
+# Curated category list. Each skill submission must reference at least one
+# category from this file. New categories require their own PR.
+
+version = 1
+
+[categories]
+workflow           = "Process and flow skills (handoff, planning, code-review)."
+language           = "Language-specific tooling (go, rust, python, typescript)."
+framework          = "Framework-specific skills (react, django, fastapi)."
+data               = "Data analysis, SQL, visualization."
+infrastructure     = "Infrastructure, DevOps, Kubernetes, Terraform."
+documentation      = "Documentation generation and technical writing."
+testing            = "Test generation, coverage analysis, QA workflows."
+context-management = "Skills that manage session state, context, or memory."
+meta               = "Skills for working with skills (skill-creator, skill-tester)."
+integration        = "Third-party service integrations."
